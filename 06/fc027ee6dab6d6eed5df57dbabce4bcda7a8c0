@@ -1,0 +1,44 @@
+.github/PULL_REQUEST_TEMPLATE/adr.md
+  h_15058bfea153ec 1-18
+.gitignore
+  h_15058bfea153ec 1
+README.md
+  h_15058bfea153ec 1-37
+domains/export-shipments/ADR-EXP-0001-postgresql-17-primary-store.md
+  h_15058bfea153ec 1-71
+domains/export-shipments/ADR-EXP-0002-hybrid-partitioning-and-toast-isolation.md
+  h_15058bfea153ec 1-73
+domains/export-shipments/ADR-EXP-0003-monthly-partition-lifecycle-and-retention.md
+  h_15058bfea153ec 1-60
+domains/export-shipments/ADR-EXP-0004-ingestion-engine-selection.md
+  h_15058bfea153ec 1-71
+domains/export-shipments/ADR-EXP-0005-cross-domain-lww-and-state-version.md
+  h_15058bfea153ec 1-75
+domains/export-shipments/ADR-EXP-0006-delivery-semantics-and-pg-sink-mechanics.md
+  h_15058bfea153ec 1-67
+domains/export-shipments/ADR-EXP-0007-tracking-rollups-strategy.md
+  h_15058bfea153ec 1-74
+domains/export-shipments/ADR-EXP-0008-stateful-upgrades-and-dual-cpd-dr.md
+  h_15058bfea153ec 1-73
+domains/export-shipments/README.md
+  h_15058bfea153ec 1-27
+global/ADR-GLB-0000-adr-repository-and-documentation-governance.md
+  h_15058bfea153ec 1-178
+global/ADR-GLB-0001-pipe-contract-schema-evolution-and-dlq.md
+  h_15058bfea153ec 1-69
+global/ADR-GLB-0002-api-contract-pagination-and-caching.md
+  h_15058bfea153ec 1-65
+global/README.md
+  h_15058bfea153ec 1-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "06fc027ee6dab6d6eed5df57dbabce4bcda7a8c0",
+  "prompts": {},
+  "humans": {
+    "h_15058bfea153ec": {
+      "author": "Carlos Luis Chacin Galue <carloslcg@inditex.com>"
+    }
+  }
+}
